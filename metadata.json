@@ -1,0 +1,8 @@
+{
+  "name": "Campusphere",
+  "description": "A next-gen campus social platform featuring neon aesthetics, event discovery, and AI-enhanced social interactions.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
